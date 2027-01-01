@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-rail.svg" width="100%" alt="thunyach3t — Thai and Japanese Railway Minimal Banner" />
+  <img src="./assets/hero-rail-2.svg" width="100%" alt="thunyach3t — Thai and Japanese Railway Minimal Banner" />
 </div>
 
 <br/>
